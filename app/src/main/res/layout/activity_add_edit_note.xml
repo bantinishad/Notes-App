@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Title"
+
+        android:textSize="18sp" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:background="#B1E8EF"
+        android:layout_height="600dp">
+    <EditText
+        android:id="@+id/etContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textColor="@color/black"
+        android:layout_weight="1"
+        android:hint="Content"
+
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:layout_marginTop="12dp" />
+
+    </ScrollView>
+    <Button
+        android:layout_marginTop="10dp"
+        android:id="@+id/btnSave"
+        android:backgroundTint="@color/black"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save" />
+
+</LinearLayout>
